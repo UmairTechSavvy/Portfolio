@@ -1,278 +1,752 @@
-.about-container .left-about p{
-  padding-left: 0;
+
+@media  screen and (max-width:600px) {
+
+     header{
+
+        padding: 0;
+    }
+
+    header .right-header{
+
+padding: 2rem;
+
+    }
+
+    .theme-btn{
+
+
+        width: 50px;
+        height: 50px;
+    }
+
+    .header-content{
+
+grid-template-columns: 1fr ;
+padding-bottom: 6rem;
+
+    }
+
+    .left-header{
+
+.h-shape{
+    display: none;
 }
 
-@media screen and (max-width: 600px) {
-  header{
-      padding: 0 !important;
-  }
-  .theme-btn{
-      width: 50px;
-      height: 50px;
-  }
-  .header-content{
-      grid-template-columns: repeat(1, 1fr);
-      padding-bottom: 6rem;
-  }
 
-  .left-header{
-      .h-shape{
-          display: none;
-      }
-  }
-  .right-header{
-      grid-row: 1;
-      padding-right: 0rem !important;
-      width: 90%;
-      margin: 0 auto;
-      .name{
-          font-size: 2.5rem !important;
-          text-align: center;
-          padding-top: 3rem;
-      }
-  }
-  .header-content .left-header .image{
-      margin: 0 auto;
-      width: 90%;
-  }
+    }
 
-  .controls{
-      top: auto;
-      bottom: 0;
-      flex-direction: row;
-      justify-content: center;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 100%;
-      background-color: var(--color-grey-5);
-      .control{
-          margin: 1rem .3rem;
-      }
-  }
+    .right-header{
 
-  .about-container{
-      grid-template-columns: repeat(1, 1fr);
-      .right-about{
-          grid-template-columns: repeat(1, 1fr);
-          padding-top: 6.5rem;
-      }
-      .left-about{
-          padding-right: -20px;
-          p{
-              padding-left: -20px;
+grid-row: 1;
+width: 90%;
+margin: 0 auto;
+.name{
+    font-size: 2.5rem;
+}
+
+    }
+
+    .about-container {
+        padding: 0;
+        grid-template-columns: 1fr;
+        overflow-x: hidden; // Prevent horizontal scrolling
+      
+        .right-about {
+          grid-template-columns: 1fr;
+          padding-top: 2rem;
+        }
+      
+        .left-about {
+          padding-right: 0;
+      
+          p {
+            padding-left: 0;
           }
+        }
       }
-  }
 
-  .timeline{
-      grid-template-columns: repeat(1, 1fr);
-      padding-bottom: 6rem;
-  }
+.timeline{
 
-  .container{
-      padding: 2rem 2.5rem !important;
-  }
+  margin-top: 0; /* Remove top margin */
+    padding-top: 0; /* Remove top padding */
+    padding-bottom: 6rem; /* Retain bottom padding for space after the timeline */
+    display: grid; /* Assuming grid layout, you can modify if using flex */
+    grid-template-columns: 1fr;
+}
 
-  .about-stats{
-      .progress-bars{
-          grid-template-columns: repeat(1, 1fr);
-      }
-  }
+.timeline{
+    .timeline-item{
 
-  .portfolios{
-      grid-template-columns: repeat(1, 1fr);
-      padding-bottom: 6rem;
-      margin-top: 1rem;
-  }
+        h5{
+            font-size: 0.5rem;
+        }
+        span{
 
-  .blogs{
-      grid-template-columns: repeat(1, 1fr);
-      padding-bottom: 6rem;
-  }
+            display: block;
+        }
+    }
+}
 
-  .contact-content-con{
-      flex-direction: column;
-      .right-contact{
-          margin-left: 0;
-          margin-top: 2.5rem;
+.about-stats{
+    margin-top: 280px;
+    font-size: 2rem;
+    width: 200px;
+    height: 150px;
+}
+
+.about-stats{
+    .progress-bars{
+        .progress-con{
+
+font-size: .3;
+width: 40%;
+
+        }
+        
+    }
+}
+
+.about-stats{
+.progress-bars{
+    .progress-bar{
+
+        grid-template-columns: 1fr;
+        font-size: 0.9rem;
+        
+    }
+
+    
+
+}
+
+
+}
+
+
+
+
+.section{
+    padding: 2rem 2.5rem;
+}
+
+
+// Define a mixin for setting margins between sections
+@mixin section-margin {
+    margin-right: 20px; // Adjust the margin as needed
+}
+
+// Apply the section margin to sections
+.control {
+    display: flex; // Ensure flexbox layout
+    justify-content: flex-start; // Align items to the start of the container
+    align-items: center; // Align items vertically
+    // Include the section margin mixin for all children except the last one
+    > .controll:not(:last-child) {
+        @include section-margin;
+    }
+
+    .controll {
+        padding: 10px; // Adjust padding as needed
+        cursor: pointer; // Optional: Add cursor pointer for better UX
+        // Add styles for each .controll element
+        &.active-btn {
+            font-weight: bold; // Example style for active button
+        }
+    }
+}
+
+//port
+
+.portfolios{
+
+
+    grid-template-columns: 1fr;
+    padding-bottom: 6rem;
+   
+}
+
+
+.main-title{
+h2{
+font-size: 3rem;
+
+margin-right: 50px;
+
+}
+
+}
+
+.main-title{
+    h2{
+        font-size: 2.5rem;
+span{
+    font-size: 2.5rem;
+}
+.bg-text{
+    font-size: 2.5rem;
+}
+    }
+}
+
+.port-text{
+
+margin-top: 20px;
+
+}
+
+
+.contact-content-con{
+
+flex-direction: column;
+.right-contact{
+
+    margin-left: 0;
+    margin-top: 2.5rem;
+}
+
+}
+
+.contact-icons{
+    .contact-icon{
+
+padding-bottom: 60px;
+
+    }
+}
+
+/*.contact-info{
+.contact-item{
+    .icon{
+        display: flex;
+        position: absolute;
+        left: 10px;
+    }
+p{
+    display: flex;
+
+  
+
+  position: absolute;
+  right: 20px;
+}
+
+}
+span{
+font-size: 1rem;
+display: block;
+}
+
+
+
+}*/
+
+
+
+
+
+
+
+
+@media screen and (max-width:1029px){
+
+    .timeline{
+         margin-top: 0; /* Remove top margin */
+    padding-top: 0; /* Remove top padding */
+    padding-bottom: 6rem; /* Retain bottom padding for space after the timeline */
+    display: grid; /* Assuming grid layout, you can modify if using flex */
+    grid-template-columns: 1fr;
+        }
+        
+        .timeline{
+            .timeline-item{
+        
+                h5{
+                    font-size: 2rem;
+                }
+                span{
+        
+                    display: block;
+                }
+            }
+        }
+        
+
+            .contact-info{
+                
+            .contact-item{
+                margin: 50px;
+            p{
+                display: flex;
+                justify-content: flex-end;
+                font-size: 1rem;
+          
+              position: absolute;
+              left: 37rem;
+        
+            }
+            span{
+            font-size: 1rem;
+         
+            
+            
+            
+            
+            }
+            
+            
+            }
+            
+            }
+
+}
+
+
+@media screen and (max-width:820px){
+
+    .timeline{
+        grid-template-columns: 1fr ;
+        padding-bottom: 6rem;
+        }
+        
+        .timeline{
+            .timeline-item{
+        
+                h5{
+                    font-size: 1.7rem;
+                }
+                span{
+        
+                    display: block;
+                }
+            }
+        }
+     
+
+}
+
+@media screen and (max-width:780px){
+
+
+.portfolios{
+    .portfolio-item{
+
+        .icons{
+            display: flex;
+            .icon{
+
+                position: absolute;
+left: 500px;
+
+            }
+
+
+        }
+        
+    }
+}
+
+    .about-container{
+
+        grid-template-columns: 1fr;
+        .right-about{
+            grid-template-columns: 1fr 1fr;
+            padding-top: 2.5rem;
+        }
+       
+        
+        }
+
+}
+
+@media screen and (max-width:590px){
+
+    .about-container{
+
+        grid-template-columns: 1fr;
+        .right-about{
+            grid-template-columns: 1fr;
+            padding-top: 2.5rem;
+        }
+      
+        
+        }
+
+
+        .timeline{
+            grid-template-columns: 1fr ;
+            padding-bottom: 6rem;
+            }
+            
+            .timeline{
+                .timeline-item{
+            
+                    h5{
+                        font-size: 1rem;
+                    }
+                    span{
+            
+                        display: block;
+                    }
+                }
+            }
+}
+
+
+
+@media screen and (max-width:1432px){
+header{
+    padding: 0;
+}
+
+
+
+section{
+
+
+    padding: 7rem 11rem;
+}
+    .contact-content-con{
+        flex-direction: column;
+        .right-contact{
+
+
+            margin-left: 0;
+            margin-top: 2.5rem;
+        }
+    }
+   
+}
+
+@media screen and (max-width:860px){
+
+
+    .contact-info{
+                
+        .contact-item{
+            margin: 50px;
+        p{
+            display: flex;
+            justify-content: flex-end;
+            font-size: 1rem;
+      
+          position: absolute;
+          left: 25rem;
+        }
+    }
+}
+
+}
+
+
+@media screen and (max-width:662px){
+    
+.portfolios{
+    .portfolio-item{
+
+        .icons{
+            display: flex;
+            .icon{
+
+                position: absolute;
+left: 300px;
+
+            }
+
+
+        }
+        
+    }
+}
+
+    .contact-info{
+                
+        .contact-item{
+            margin: 50px;
+        p{
+            display: flex;
+            justify-content: flex-end;
+            font-size: 1rem;
+      
+          position: absolute;
+          left: 20rem;
+        }
+    }
+}
+
+}
+
+
+@media screen and (max-width:580px){
+
+    .contact-info{
+                
+        .contact-item{
+            margin: 50px;
+        p{
+            display: flex;
+            justify-content: flex-end;
+            font-size: 1rem;
+      
+          position: absolute;
+          left: 18rem;
+        }
+    }
+}
+
+}
+
+@media screen and (max-width:550px){
+
+
+    .contact-info{
+                
+        .contact-item{
+            margin: 50px;
+            .icon{
+position: absolute;
+display: flex;
+left: 20px;
+
+
+            }
+        p{
+            display: flex;
+            justify-content: flex-end;
+            font-size: 1rem;
+      
+          position: absolute;
+          left: 13rem;
+        }
+    }
+}
+}
+
+@media screen and (max-width:460px){
+    .header-content{
+
+
+        display: grid;
+        grid-template-columns: repeat(2 , 1fr);
+        min-height: 100vh;
+        
+        
+         .right-header{
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          padding-right: 15rem;
+          .name{
+        
+            font-size: 2.7rem;
+           
+          }
+        
+          p{
+            margin: 1.5rem 0;
+            line-height: 2rem;
+          }
+        
+        
+        
+        }
+        }
+    .timeline{
+        .timeline-item{
+h5{
+
+font-size: 0.8rem;
+
+}
+
+
+    }
+}
+    
+.portfolios{
+    .portfolio-item{
+h3{
+    font-size: 20px;
+}
+        .icons{
+            display: flex;
+            .icon{
+
+                position: absolute;
+left: 15.3rem;
+top: 0rem;
+
+
+            }
+
+
+        }
+        
+    }
+}
+.stat-title{
+    text-align: left;
+}
+
+    .contact-info{
+                
+        .contact-item{
+            margin: 50px;
+            .icon{
+position: absolute;
+display: flex;
+left: 20px;
+
+
+            }
+        p{
+            display: block;
+            justify-content: flex-end;
+            font-size: 0.8rem;
+      
+          position: absolute;
+          left: 13rem;
+        }
+    }
+}
+.contact-icons{
+    .contact-icon{
+padding-bottom: 30px;
+margin-top: 20px;
+
+    }
+}
+}
+
+
+@media screen and (max-width:382px){
+    .header-content{
+
+
+        display: grid;
+        grid-template-columns: repeat(2 , 1fr);
+        min-height: 100vh;
+        
+        
+         .right-header{
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          padding-right: 15rem;
+          .name{
+        
+            font-size: 2.7rem;
+           
+          }
+        
+          p{
+            margin: 1.5rem 0;
+            line-height: 2rem;
+          }
+        
+        
+        
+        }
+        }
+        
+    
+    .about-container{
+       overflow: hidden;
+    }
+    .control {
+        position: fixed;
+        overflow-x: hidden;
+        overflow-y: hidden;
+    
+       
       }
       
-  }
-  .contact-content-con .right-contact .i-c-2{
-      flex-direction: column;
-  }
-  .contact-content-con .right-contact .i-c-2 :last-child{
-      margin-left: 0;
-      margin-top: 1.5rem;
-  }
+    .right-header{
 
-  .contact-content-con .right-contact{
-      margin-bottom: 6rem;
-  }
+        grid-row: 1;
+        width: 100%;
+        margin: 0 auto;
+        .name{
+            font-size: 2.5rem;
+        }
+        
+            }
 
-  .contact-item{
-      flex-direction: column;
-      margin: 1rem 0;
-      p{
-          font-size: 15px;
-          color: var(--color-grey-2);
-      }
-      span{
-          font-size: 15px;
-      }
-      .icon{
-          grid-template-columns: 25px 1fr;
-      }
-  }
+            .timeline{
+                grid-template-columns: 1fr;
+                padding-bottom: 7rem;
+            
+                }
+                
+                .timeline {
+                    .timeline-item {
+                        position: relative; /* Ensure position is relative for absolute positioning */
+                        padding-bottom: 100px; /* Adjust padding if needed */
+                        
+                        h5 {
+                            font-size: 11px;
+                            text-align: left;
+                            padding: 0;
+                        }
+                        span {
+                            display: block;
+                        }
+                        
+                        /* Style the line */
+                        &:before {
+                            content: '';
+                            position: absolute;
+                            top: 0;
+                            left: 10px; /* Adjust the position of the line */
+                            width: calc(100% - 20px); /* Set the width of the line */
+                            height: 2px; /* Set the thickness of the line */
+                            background-color: black; /* Set the color of the line */
+                        }
+                    }
+                }
+                
+                .stat-title{
+                    text-align: left;
+                  
+                }
+               
 
-
-  .main-title{
-      h2{
-          font-size: 2rem;
-          span{
-              font-size: 2.3rem;
-          }
-          .bg-text{
-              font-size: 2.3rem;
-          }
-      }
-  }
-}
-
-@media screen and (max-width: 1432px) {
-  .container {
-    padding: 7rem 11rem;
-  }
-
-  .contact-content-con {
-    flex-direction: column;
-
-    .right-contact {
-      margin-left: 0;
-      margin-top: 2.5rem;
-    }
-  }
-
-  .contact-content-con .right-contact .i-c-2 {
-    flex-direction: column;
-  }
-
-  .contact-content-con .right-contact .i-c-2 :last-child {
-    margin-left: 0;
-    margin-top: 1.5rem;
-  }
-
-  .contact-content-con .right-contact {
-    margin-bottom: 6rem;
-  }
-
-  .main-title h2 .bg-text {
-    font-size: 5.5rem;
-  }
-}
-
-
-
-
-@media screen and (max-width:1250px){
-  .blogs{
-      grid-template-columns: repeat(2, 1fr);
-      margin-top: 6rem;
-  }
-  .portfolios{
-      grid-template-columns: repeat(2, 1fr);
-  }
-  .header-content .right-header{
-      padding-right: 9rem;
-  }
-
-}
-@media screen and (max-width:660px){
-  .blogs{
-      grid-template-columns: repeat(1, 1fr);
-  }
-  .portfolios{
-      grid-template-columns: repeat(1, 1fr);
-  }
-}
-
-@media screen and (max-width:1070px){
-  .about-container{
-      grid-template-columns: repeat(1, 1fr);
-      .right-about{
-          padding-top: 2.5rem;
-      }
-  }
-  .main-title{
-      h2{
-          font-size: 4rem;
-          span{
-              font-size: 4rem;
-          }
-          .bg-text{
-              font-size: 4.5rem;
-          }
-      }
-  }
-}
-
-@media screen and (max-width:970px){
-  .container{
-      padding: 7rem 6rem;
-  }
-  .about-container .left-about{
-      padding-right: 0rem;
-  }
-  .header-content{
-      grid-template-columns: repeat(1, 1fr);
-      padding-bottom: 6rem;
-  }
-
-  .left-header{
-      .h-shape{
-          display: none;
-      }
-      .image{
-          width: 90% !important;
-          margin: 0 auto !important;
+                .contact-info{
+                
+                    .contact-item{
+                        margin: 50px;
           
-      }
-  }
-  .right-header{
-      grid-row: 1;
-      padding-right: 0rem !important;
-      width: 90%;
-      margin: 0 auto;
-      .name{
-          font-size: 2.5rem !important;
-          text-align: center;
-          padding-top: 3rem;
-      }
-  }
-}
-@media screen and (max-width:700px){
-  .container{
-      padding: 7rem 3rem;
-  }
-  .about-stats .progress-bars{
-      grid-template-columns: repeat(1, 1fr);
-  }
-  .about-container .right-about{
-      grid-template-columns: repeat(1, 1fr);
-  }
+                    p{
+                        display: block;
+                        justify-content: flex-end;
+                        font-size: 0.8rem;
+                  
+                      position: absolute;
+                      left: 11rem;
+                    }
+                }
+            }
+            .contact-item{
+                .icon{
+                    span{
+                      font-size: 0.8rem;
 
-  .timeline{
-      grid-template-columns: repeat(1, 1fr);
-  }
-  .main-title{
-      h2{
-          font-size: 3rem;
-          span{
-              font-size: 3rem;
-          }
-          .bg-text{
-              font-size: 4rem;
-          }
-      }
-  }
+                    }
+
+                }
+            }
+
+            .contact-content-con{
+
+
+                .left-contact{
+
+
+                    .contact-icon{
+
+
+                        padding-bottom: 4rem;
+                    }
+                }
+            }
+
 }
